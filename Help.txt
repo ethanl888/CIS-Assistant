@@ -1,0 +1,58 @@
+﻿CIS配置助手 V7.0    |    F1 帮助
+
+01   选择数据库，自动生成 同名 DBC
+选择 Capture 版本及数据库，点「一键配置 CIS」。助手优先使用当前版本已配置的标准 INI。自定义环境请点击「重新识别」读取 Session Log，使用该版本自带的模板，自动在安装目录的 CIS 子目录生成新配置。MySQL 直连时 DSN、DBC 的 DSNName 及 DBC 文件主名均与选定的库名相同，例如 Parts 和 Parts.dbc。无需选择 DBC 或模板。若安装目录不可写会停止并提示。每次生成使用独立目录，旧 DBC 可随 INI 备份恢复。
+后台进程未退出时暂停写入，请先保存工程并正常退出。助手自动关闭自己启动且仍在起始页的窗口。已有工程请先保存并关闭。识别或退出失败时停止写入。
+
+02   三个目录分别设置
+已填写的目录按输入写入，留空时按当前安装根目录补全。17.2 与 17.4 配置步骤相同。Access 使用文件主名作为数据源和 DBC 名称。17.4 的默认目录如下。
+PCB 封装    share\pcb\pcb_lib\symbols
+原理图符号    tools\capture\library
+Datasheet    tools\capture\samples（内含示例 PDF）
+仅修改目录时点「仅保存库路径」。不按目录内的文件类型替换路径。请确保资源直接放在所选目录下。保存前会备份，五段配置集中到文件开头并回读核对。
+
+03   设置原理图显示
+新建 DBC 时点「原理图显示项」，逐表选择值、料号、两者、都隐藏或沿用符号库。电阻表选 Value（如 10 kΩ），芯片表选 Part Number（如 STM32F103）。默认按表名推测，请核对。分表才可独立显示，混合表共用同一设置。更换数据库或重新启动助手后需重新选择。已放置元件请另行核对。
+每张表至少有 Part_Number、Part_Type、Value、Schematic_Part，支持空格或下划线。选填 PCB_Footprint、Description、Datasheet。建议使用短文本。缺少必需列的表将跳过，其他自定义列不自动映射。
+
+04   MySQL 和其他 ODBC 数据库
+选择「MySQL 直连」→「设置」。可填主机和端口，也可粘贴 db.example.org:3306。输入用户 reader 和密码，点「获取数据库列表」。输入部分名称搜索，默认隐藏 mysql、sys、performance_schema 和 information_schema。下拉选择 Parts 或其他目标库，点「测试所选库」→「使用此连接」。若无法获取列表，可直接输入库名。切换数据库不会清空密码。点「预检配置」→「一键配置 CIS」。助手会读取所选数据库的表结构，自动创建用户 DSN 和 DBC。连接要求 TLS。服务端必须支持 TLS 和相应表的访问。一键配置时保存用户名和密码至 Windows 当前用户 ODBC，密码可被同一用户下的程序读取。建议使用只读账户。恢复 INI 或卸载助手不会删除 DSN，停止使用时请在 ODBC 管理器删除。若已有非助手创建的同名 DSN，助手停止写入。需要 64 位 MySQL Connector/ODBC，可从设置窗口打开官方驱动页面。未提供密码时无法验证需要登录的数据库。
+点「器件预览」按表查看前 100 条，检查总数和料号、类型、原理图符号齐全的条数。配置时助手仅用 DSN 再次登录并检查各表可读性。若按 Z 仍为空，先检查 CIS Explorer 中是否有筛选条件。若已有系统或用户 DSN，可选 MySQL · DSN 或其他 ODBC，在 64 位 ODBC 管理器中设置默认数据库后使用。
+助手读取当前库表和列名，复用 DSN，不创建远程表。仅支持能通过 ODBC 返回标准表及列元数据、符合第 03 节字段约定、使用默认架构的库。建议使用文本字段。切换数据源后重新核对路径和原理图显示项。新建标准库只创建 Access 文件。
+
+05   Datasheet 存放目录
+点 Datasheet 旁的浏览，选择直接存放 PDF 的文件夹，例如 D:\CIS\Datasheets。数据库的 Datasheet 列填写对应文件名，例如 LM358.pdf。助手写入 [CIS Browse Directories] 下的 Dir0，并启用 Browse。请自行核对旧表中的网址或文件名，助手不会改动记录。
+
+06   设置背景色
+退出 Capture。点主界面色块或输入 #RRGGBB，如 #202830，点「仅保存背景」即可独立修改，也可随「一键配置 CIS」一起保存。清空色值表示不修改。助手将所选 INI 中 Legacy、Light、Dark 三个主题的背景统一为该颜色，保留其余对象配色。重新启动 Capture 查看。深色背景请留意已有线条对比度。仅适用于使用上述配色节的版本。
+
+07   API 设置与自然语言操作
+在主页点「API 设置」，填写可信服务的完整 Chat Completions 地址、模型名和密钥。可用 HTTPS 或本机 HTTP。设置通过 Windows DPAPI 按当前用户加密，存于 %LOCALAPPDATA%\QiusuoCIS\api.bin。更换服务后需重新输入密钥。可删除设置，卸载也会删除该文件。
+
+点击发给 AI 时自动识别配置。选择数据库，三个目录可以分别留空。关闭 Capture。
+在「向 AI 提需求」输入「按主页配置 CIS，使用所选数据库、Allegro 封装、原理图符号和 Datasheet 目录」，点击「发给 AI」或 Ctrl + Enter。也可只说「只改原理图库为主页目录」。模型收到输入文字、再议记录及可选的表名，不会自动收到本机路径或元件记录。手动输入的路径会随文字发送。请勿在对话中输入密码。
+预览显示待写文件、原值与新值。「再议」会结合补充意见重新生成完整方案，可多次修改。取消不写配置。确认执行会备份所选 INI 并回读检查，成功后回主页。失败可继续再议。模型不能执行脚本或 SQL。
+五项对应关系
+[Part Management] Configuration File → 自动生成的 DBC 完整路径
+[Footprint Viewer Type] Type → Allegro
+[Allegro Footprints] Dir0 → PCB 封装文件夹
+[Part Library Directories] Dir0 → 原理图符号文件夹
+[CIS Browse Directories] Dir0 → Datasheet 文件夹
+还可指定背景色。勾选附带数据库表名后可按表修改显示方式，确认后助手会重新生成 DBC 并切换配置。
+08   应用和恢复
+关闭 Capture，点一键配置 CIS。Access 文件会创建独立用户 DSN，MySQL 直连也会创建用户 DSN，已有 DSN 模式复用选定的数据源。助手创建独立 DBC，备份并修改选中的 Capture.ini。重启 Capture CIS 打开原理图，按 Z 验证。需要回退时关闭 Capture，点恢复 INI，选择相应时间的备份。恢复与卸载均保留数据库、DBC 和 DSN。
+
+
+
+
+
+
+
+
+
+
+
+
+MySQL 请安装 64 位 ANSI 驱动。助手使用 utf8mb4 和反引号，读取实际字段长度并检查空字符串查询。请使用 MySQL 设置进行配置。
+
+

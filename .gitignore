@@ -1,0 +1,16 @@
+﻿*.exe
+*.pdb
+*.dll
+*.bak
+*.dbc
+*.ini
+*.mdb
+*.accdb
+*.log
+*.tmp
+*.zip
+.env*
+*.json
+*.dat
+*.key
+*.pem

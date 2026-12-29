@@ -1,0 +1,80 @@
+﻿CIS配置助手|CIS Assistant|CIS設定助手|Assistant CIS|CIS アシスタント|CIS-Assistent|CIS सहायक|Trợ lý CIS|CIS-assistent
+帮助   F1|Help F1|說明 F1|Aide F1|ヘルプ F1|Hilfe F1|सहायता F1|Trợ giúp F1|Hulp F1
+仅保存库路径|Save paths|儲存庫路徑|Enregistrer chemins|パスを保存|Pfade speichern|पथ सहेजें|Lưu đường dẫn|Paden opslaan
+API 设置|API settings|API 設定|Réglages API|API 設定|API-Optionen|API सेटिंग|Cài đặt API|API-instellingen
+Capture 版本|Capture|Capture 版本|Capture|Capture 版|Capture|Capture संस्करण|Capture|Capture
+测试连接|Test connection|測試連線|Tester la connexion|接続テスト|Verbindung testen|कनेक्शन जाँचें|Thử kết nối|Verbinding testen
+数据库 / DSN|Database / DSN|資料庫 / DSN|Base / DSN|DB / DSN|Datenbank|डेटाबेस / DSN|CSDL / DSN|Database
+Access 文件|Access file|Access 檔案|Fichier Access|Access ファイル|Access-Datei|Access फ़ाइल|Tệp Access|Access-bestand
+MySQL 直连|MySQL direct|MySQL 直連|MySQL direct|MySQL 直接接続|MySQL direkt|MySQL सीधा|MySQL trực tiếp|MySQL direct
+其他 ODBC|Other ODBC|其他 ODBC|Autre ODBC|その他 ODBC|Andere ODBC|अन्य ODBC|ODBC khác|Andere ODBC
+管理|Manage|管理|Gérer|管理|Verwalten|प्रबंधन|Quản lý|Beheer
+设置|Setup|設定|Régler|設定|Setup|सेटअप|Cài đặt|Instellen
+浏览|Browse|瀏覽|Choisir|参照|Öffnen|चुनें|Chọn|Bladeren
+INI 自动识别|Capture.ini|偵測 INI|Fichier INI|INI 検出|INI-Datei|INI फ़ाइल|Tệp INI|INI-bestand
+重新识别|Detect|重新偵測|Détecter|再検出|Erkennen|फिर खोजें|Dò lại|Detecteer
+DBC 自动生成|DBC output|自動產生 DBC|Sortie DBC|出力 DBC|DBC-Ausgabe|DBC आउटपुट|Tệp DBC|DBC-uitvoer
+器件预览|Parts preview|元件預覽|Aperçu|部品一覧|Vorschau|पुर्ज़े देखें|Xem trước|Voorbeeld
+PCB 封装库|Footprints|PCB 封裝庫|Empreintes|フットプリント|Footprints|फुटप्रिंट|Footprint|Footprints
+原理图符号库|Symbols|電路圖符號庫|Symboles|回路図記号|Symbole|प्रतीक|Ký hiệu|Symbolen
+建库模板|Template|建庫範本|Modèle|テンプレート|Vorlage|टेम्पलेट|Mẫu|Sjabloon
+原理图背景|Background|電路圖背景|Arrière-plan|回路図背景|Hintergrund|पृष्ठभूमि|Màu nền|Achtergrond
+清空|Clear|清除|Effacer|クリア|Leeren|हटाएँ|Xóa|Wis
+仅保存背景|Save color|儲存背景|Enregistrer|背景を保存|Farbe sichern|रंग सहेजें|Lưu màu|Kleur opslaan
+新建标准库|New library|新增標準庫|Créer base|新規作成|Neue DB|नई लाइब्रेरी|Tạo thư viện|Nieuwe DB
+恢复 INI|Restore INI|還原 INI|Rétablir INI|INI 復元|INI laden|INI बहाल|Phục hồi INI|INI herstel
+原理图显示项|Display fields|電路圖顯示項|Champs visibles|表示項目|Anzeigefelder|दिखने वाले फ़ील्ड|Mục hiển thị|Weergave
+预检配置|Preflight|預先檢查|Vérifier|事前確認|Prüfen|जाँचें|Kiểm tra|Controle
+一键配置 CIS|Configure CIS|設定 CIS|Configurer CIS|CIS を設定|CIS einrichten|CIS सेट करें|Cấu hình CIS|CIS instellen
+向 AI 提需求|Ask AI|向 AI 提需求|Demander à l’IA|AI に依頼|KI fragen|AI से पूछें|Hỏi AI|Vraag AI
+发给 AI|Send|傳送|Envoyer|送信|Senden|भेजें|Gửi|Stuur
+自定义路径|Custom path|自訂路徑|Autre chemin|カスタム|Eigener Pfad|अन्य पथ|Tùy chỉnh|Eigen pad
+留空使用 Cadence 自带目录|Blank uses Cadence defaults|留空使用 Cadence 預設目錄|Vide = dossier Cadence|空欄で Cadence 既定値|Leer = Cadence-Standard|खाली रखने पर Cadence का पथ|Trống = mặc định Cadence|Leeg = Cadence-map
+附带数据库表名（按表修改显示时勾选）   ·   Ctrl + Enter 提交|Include table names for per-table settings · Ctrl + Enter|附加資料表名稱 · Ctrl + Enter|Inclure les noms des tables · Ctrl + Entrée|テーブル名を送信 · Ctrl + Enter|Tabellennamen mitsenden · Strg + Enter|तालिका नाम भी भेजें · Ctrl + Enter|Gửi tên bảng · Ctrl + Enter|Tabelnamen meesturen · Ctrl + Enter
+例如：按主页数据库和三个目录配置 CIS，封装查看器用 Allegro。|Example: Configure CIS with these paths and use Allegro.|例如：使用目前路徑設定 CIS 和 Allegro。|Configurer CIS avec ces chemins et Allegro.|このパスと Allegro で CIS を設定して。|CIS mit diesen Pfaden und Allegro einrichten.|इन पथों और Allegro से CIS सेट करें।|Cấu hình CIS với các đường dẫn này và Allegro.|Stel CIS in met deze paden en Allegro.
+主机或主机:端口|Host or host:port|主機或主機:連接埠|Hôte ou hôte:port|ホスト:ポート|Host oder Host:Port|होस्ट या होस्ट:पोर्ट|Máy chủ:cổng|Host of host:poort
+端口|Port|連接埠|Port|ポート|Port|पोर्ट|Cổng|Poort
+用户名|Username|使用者名稱|Utilisateur|ユーザー名|Benutzername|उपयोगकर्ता|Tên người dùng|Gebruiker
+密码|Password|密碼|Mot de passe|パスワード|Passwort|पासवर्ड|Mật khẩu|Wachtwoord
+获取数据库列表|List databases|取得資料庫清單|Lister les bases|DB 一覧|Datenbanken|डेटाबेस सूची|Liệt kê CSDL|Databases tonen
+显示系统库|System databases|顯示系統庫|Bases système|システム DB|System-DBs|सिस्टम डेटाबेस|CSDL hệ thống|Systeem-DB's
+搜索库名|Search|搜尋庫名|Rechercher|検索|Suche|खोजें|Tìm kiếm|Zoeken
+目标数据库|Database|目標資料庫|Base cible|対象 DB|Zieldatenbank|डेटाबेस|CSDL đích|Doeldatabase
+官方驱动|Driver|官方驅動程式|Pilote|ドライバー|Treiber|ड्राइवर|Trình điều khiển|Stuurprogramma
+测试所选库|Test database|測試所選庫|Tester la base|DB テスト|DB prüfen|डेटाबेस जाँचें|Kiểm tra CSDL|Database testen
+使用此连接|Use connection|使用此連線|Utiliser|接続を使用|Übernehmen|इसे चुनें|Dùng kết nối|Gebruiken
+模型名称|Model|模型名稱|Modèle|モデル名|Modell|मॉडल|Mô hình|Model
+接口完整 URL|Endpoint URL|完整端點 URL|URL complète|接続先 URL|Endpunkt-URL|API URL|URL đầy đủ|Volledige URL
+保存设置|Save|儲存設定|Enregistrer|保存|Speichern|सहेजें|Lưu|Opslaan
+删除已存设置|Delete settings|刪除設定|Supprimer|設定を削除|Löschen|सेटिंग हटाएँ|Xóa cài đặt|Verwijderen
+删除本机 API 设置？|Delete local API settings?|刪除本機 API 設定？|Supprimer les réglages API ?|API 設定を削除しますか？|API-Einstellungen löschen?|API सेटिंग हटाएँ?|Xóa cài đặt API?|API-instellingen wissen?
+取消|Cancel|取消|Annuler|キャンセル|Abbrechen|रद्द करें|Hủy|Annuleren
+再议|Revise|再議|Réviser|再検討|Überarbeiten|फिर सोचें|Xem lại|Herzien
+确认执行|Apply|確認執行|Appliquer|実行|Anwenden|लागू करें|Áp dụng|Toepassen
+确认选择|Confirm|確認選擇|Confirmer|確定|Bestätigen|पुष्टि करें|Xác nhận|Bevestigen
+元件表|Parts table|元件表|Table des composants|部品テーブル|Bauteiltabelle|पुर्ज़ों की तालिका|Bảng linh kiện|Onderdelentabel
+原理图显示|Visible fields|電路圖顯示|Champs visibles|表示項目|Sichtbare Felder|दिखने वाले फ़ील्ड|Mục hiển thị|Zichtbare velden
+值 / 阻值（Value）|Value|數值 / 阻值|Valeur|値|Wert|मान|Giá trị|Waarde
+料号（Part Number）|Part number|料號|Référence|部品番号|Teilenummer|पुर्ज़ा क्रमांक|Mã linh kiện|Onderdeelnummer
+值和料号|Value and part number|數值和料號|Valeur et référence|値と部品番号|Wert und Teilenummer|मान और क्रमांक|Giá trị và mã|Waarde en nummer
+都隐藏|Hide both|全部隱藏|Tout masquer|両方非表示|Beide ausblenden|दोनों छुपाएँ|Ẩn cả hai|Beide verbergen
+沿用符号库|Symbol defaults|沿用符號庫|Selon symbole|記号の既定値|Symbolvorgaben|प्रतीक का डिफ़ॉल्ट|Theo ký hiệu|Symboolinstellingen
+请保存工程并退出 Capture。|Save your project and close Capture.|請儲存專案並退出 Capture。|Enregistrez et fermez Capture.|保存して Capture を終了してください。|Projekt speichern und Capture schließen.|प्रोजेक्ट सहेजकर Capture बंद करें।|Lưu dự án và đóng Capture.|Sla op en sluit Capture.
+InstallPrompt|Install for this user and create a desktop shortcut?|為目前使用者安裝並建立桌面捷徑？|Installer pour cet utilisateur et créer un raccourci ?|現在のユーザーにインストールし、ショートカットを作成しますか？|Für diesen Benutzer installieren und Desktopverknüpfung erstellen?|इस उपयोगकर्ता के लिए इंस्टॉल कर डेस्कटॉप शॉर्टकट बनाएँ?|Cài cho người dùng này và tạo lối tắt?|Installeren en een snelkoppeling maken?
+Intro|Check the INI and database. Blank folders use Cadence defaults. Close Capture before applying.|核對 INI 與資料庫。目錄留空使用 Cadence 預設值。套用前請關閉 Capture。|Vérifiez INI et base. Dossiers vides = valeurs Cadence. Fermez Capture avant application.|INI と DB を確認し、Capture を終了してください。空欄は既定のフォルダーです。|INI und Datenbank prüfen. Leere Pfade nutzen Cadence-Standardwerte. Capture schließen.|INI और डेटाबेस जाँचें। खाली पथ पर डिफ़ॉल्ट लागू होगा। पहले Capture बंद करें।|Kiểm tra INI và CSDL. Thư mục trống dùng mặc định. Đóng Capture trước khi áp dụng.|Controleer INI en database. Lege paden gebruiken standaardmappen. Sluit Capture.
+Warning|List databases or type a name. The user DSN stores the password. Programs running as you can read it.|列出或輸入資料庫。使用者 DSN 儲存密碼，同一使用者的程式可以讀取。|Listez les bases ou saisissez un nom. Les programmes du même utilisateur peuvent lire le mot de passe du DSN.|DB を選択または入力。ユーザー DSN のパスワードは同じユーザーのアプリから読み取り可能です。|Datenbank wählen oder eingeben. Programme dieses Benutzers können das im DSN gespeicherte Passwort lesen.|डेटाबेस चुनें या नाम लिखें। इसी उपयोगकर्ता के प्रोग्राम DSN का पासवर्ड पढ़ सकते हैं।|Chọn hoặc nhập CSDL. Chương trình cùng người dùng đọc được mật khẩu đã lưu trong DSN.|Kies of typ een database. Andere programma’s van deze gebruiker kunnen het DSN-wachtwoord lezen.
+Guide|Choose the Capture version and Access file or MySQL database. Check paths, run Preflight, then Configure CIS. Open a schematic and press Z. Restore INI only restores the settings file.|選擇版本和 Access 檔案或 MySQL 資料庫。核對路徑，預先檢查後設定 CIS。開啟電路圖按 Z。還原 INI 僅還原設定檔。|Choisissez la version et la base Access ou MySQL. Vérifiez les chemins, puis configurez CIS. Appuyez sur Z dans le schéma. La restauration concerne seulement le fichier INI.|バージョンと Access または MySQL を選択。パスを確認して事前確認後に CIS を設定します。回路図で Z を押します。復元対象は INI のみです。|Version und Access-Datei oder MySQL-Datenbank wählen. Pfade prüfen, CIS einrichten und im Schaltplan Z drücken. Nur die INI wird wiederhergestellt.|संस्करण और Access या MySQL चुनें। पथ जाँचें, फिर CIS सेट करें। सर्किट में Z दबाएँ। बहाली केवल INI की होती है।|Chọn phiên bản và Access hoặc MySQL. Kiểm tra đường dẫn rồi cấu hình CIS. Nhấn Z trên sơ đồ. Chỉ tệp INI được khôi phục.|Kies versie en Access of MySQL. Controleer de paden en stel CIS in. Druk in het schema op Z. Herstel geldt alleen voor INI.
+Switch|Reload the app? Unsaved entries will be lost.|重新載入？未儲存的輸入會遺失。|Recharger ? Les saisies non enregistrées seront perdues.|再起動しますか？未保存の入力は失われます。|Neu laden? Ungespeicherte Eingaben gehen verloren.|फिर खोलें? बिना सहेजी जानकारी मिटेगी।|Tải lại? Nội dung chưa lưu sẽ mất.|Opnieuw laden? Niet-opgeslagen invoer gaat verloren.
+点「设置」获取数据库列表，选中目标库后点「使用此连接」。|Open Setup and select a database.|開啟設定並選擇資料庫。|Ouvrez les réglages et choisissez une base.|設定で DB を選択してください。|Datenbank im Setup wählen.|सेटअप में डेटाबेस चुनें।|Chọn CSDL trong cài đặt.|Kies een database bij Instellen.
+请选择 Access 文件，核对下方目录。|Choose an Access file and check the directories.|選擇 Access 檔案並核對目錄。|Choisissez le fichier Access et vérifiez les dossiers.|Access ファイルとフォルダーを確認してください。|Access-Datei wählen und Pfade prüfen.|Access फ़ाइल चुनें और पथ जाँचें।|Chọn tệp Access và kiểm tra thư mục.|Kies een Access-bestand en controleer de mappen.
+连接成功，可见表 |Connected. Tables: |已連線。資料表數量 |Connexion établie. Tables : |接続済み。テーブル数 |Verbunden. Tabellen: |कनेक्ट हुआ। तालिकाएँ |Đã kết nối. Số bảng |Verbonden. Tabellen: 
+正在获取数据库名称…|Loading databases…|正在取得資料庫…|Chargement des bases…|DB 読み込み中…|Lade Datenbanken…|डेटाबेस लोड हो रहे हैं…|Đang tải CSDL…|Databases laden…
+正在测试所选库…|Testing…|正在測試…|Test en cours…|テスト中…|Verbindungstest…|जाँच जारी…|Đang kiểm tra…|Testen…
+补充要求后点「再议」，留空可重新理解。执行前请关闭 Capture。|Add feedback or leave blank and revise. Close Capture before applying.|補充後再議，或留空重試。執行前請關閉 Capture。|Ajoutez des détails ou réessayez. Fermez Capture avant application.|補足して再検討、または空欄で再試行。実行前に Capture を終了してください。|Ergänzen oder erneut versuchen. Vor Anwendung Capture schließen.|सुझाव दें या फिर प्रयास करें। पहले Capture बंद करें।|Bổ sung hoặc thử lại. Đóng Capture trước khi áp dụng.|Vul aan of probeer opnieuw. Sluit Capture voor toepassen.
+执行前确认  ·  |Review changes · |執行前確認 · |Vérifier · |変更の確認 · |Prüfen · |पुष्टि · |Xác nhận · |Controle · 
+正在理解需求… 尚未写入任何设置。|Preparing a plan. No changes yet.|正在理解需求，尚未寫入。|Préparation sans modification…|計画を作成中。変更はありません。|Plan wird erstellt. Noch keine Änderungen.|योजना बन रही है। कोई बदलाव नहीं।|Đang lập kế hoạch. Chưa thay đổi.|Plan maken. Nog geen wijzigingen.
+已加密保存 API 设置。|API settings encrypted and saved.|API 設定已加密儲存。|Réglages API chiffrés et enregistrés.|API 設定を暗号化して保存しました。|API-Einstellungen verschlüsselt gespeichert.|API सेटिंग एन्क्रिप्ट कर सहेजी गई।|Đã mã hóa và lưu cài đặt API.|API-instellingen versleuteld opgeslagen.
+请选择 数据库 / DSN。|Choose a database or DSN.|請選擇資料庫或 DSN。|Sélectionnez une base ou un DSN.|DB または DSN を選択してください。|Datenbank oder DSN wählen.|डेटाबेस या DSN चुनें।|Chọn CSDL hoặc DSN.|Kies een database of DSN.
+正在后台识别 Capture 配置…|Detecting Capture…|正在偵測 Capture…|Détection de Capture…|Capture を検出中…|Capture wird erkannt…|Capture खोज रहे हैं…|Đang dò Capture…|Capture zoeken…
+等待 Capture 后台进程退出…|Waiting for Capture to exit…|正在等待 Capture 結束…|Fermeture de Capture…|Capture の終了待ち…|Warte auf Ende von Capture…|Capture बंद होने की प्रतीक्षा…|Đang chờ Capture thoát…|Wachten tot Capture sluit…
+器件预览  /  |Preview / |預覽 / |Aperçu / |プレビュー / |Vorschau / |पूर्वावलोकन / |Xem trước / |Voorbeeld / 
